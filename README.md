@@ -3,7 +3,7 @@
 
 **Think like a detective. Investigate like an expert.**
 
-An interactive cybersecurity investigation experience created for the BCS Breakout Initiative at Heriot-Watt University Dubai, hosted by me!
+An interactive cybersecurity investigation experience created for the British Computer Society (BCS) Breakout Initiative at Heriot-Watt University Dubai, hosted by me!
 
 Step into the role of a cybersecurity investigator at **Aurelia Global**. A suspicious email, an unfamiliar login, and unexpected access to sensitive company files suggest that something has gone wrong.
 
